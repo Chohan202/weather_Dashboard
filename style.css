@@ -1,0 +1,124 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== BODY & BACKGROUND ========== */
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("https://images.unsplash.com/photo-1501630834273-4b5604d2ee31");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ========== HEADING ========== */
+#heading {
+    color: black;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+/* ========== TOP CONTAINER ========== */
+.top-container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ========== SEARCH SECTION ========== */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search p {
+    font-weight: bold;
+}
+
+#dropdown {
+    padding: 6px 10px;
+    font-size: 16px;
+}
+
+/* ========== MAIN WEATHER CARD (TOP) ========== */
+.top-container .card {
+    width: 100%;
+    max-width: 350px;
+    background: rgba(240, 248, 255, 0.9);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.top-container .weather-icon {
+    width: 80px;
+    height: 80px;
+}
+
+/* ========== TEXT STYLES ========== */
+.city-name,
+.temperature,
+.weather-desc {
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+/* ========== BOTTOM CONTAINER ========== */
+.bottom-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 20px;
+    justify-items: center;
+}
+
+
+/* ========== REFRESH BUTTON ========== */
+.bottom-container button {
+    grid-column: 1 / -1;
+    width: fit-content;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    background-color: #1e90ff;
+    color: white;
+    justify-self: center;
+}
+
+/* ========== WEATHER CARDS ========== */
+.bottom-container .card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+}
+
+.bottom-container .card:hover {
+    transform: translateY(-5px);
+}
+
+.bottom-container .weather-icon {
+    width: 60px;
+    height: 60px;
+}
+
